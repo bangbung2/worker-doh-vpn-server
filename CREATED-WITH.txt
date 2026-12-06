@@ -1,0 +1,4 @@
+Scaffolded with create-cloudflare v2.75.4 using Worker + Durable Objects (JavaScript).
+Adapted to Worker DoH VPN UI v0.1.1.
+Git repository prepared separately after successful deployment and public TCP/HTTPS testing.
+Actual private src/embedded.js is ignored and must not be committed.

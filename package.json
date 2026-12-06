@@ -1,0 +1,21 @@
+{
+  "name": "worker-doh-vpn-server",
+  "version": "0.1.1",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "start": "wrangler dev",
+    "test": "node --test test/*.test.js",
+    "test:runtime": "node scripts/runtime-test.mjs",
+    "setup": "node scripts/setup-credentials.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  },
+  "type": "module",
+  "description": "Worker-only experimental TCP and DNS VPN backend with authenticated settings UI",
+  "engines": {
+    "node": ">=22.12"
+  }
+}

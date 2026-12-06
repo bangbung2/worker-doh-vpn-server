@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "durable-object-starter",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-05",
+  "workers_dev": true,
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "TCP_SESSIONS",
+        "class_name": "TcpSession"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "TcpSession"
+      ]
+    }
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "upload_source_maps": false
+}

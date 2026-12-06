@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+.bundle/
+.single-check/
+.git/
+src/embedded.js
+.dev.vars*
+.env*
+*.log
+*.private.js
+*.jks
+*.keystore
+*.password
